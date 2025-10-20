@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MedHistory - персональная система управления медицинской историей с AI-анализом документов">
+    <title>MedHistory - Ваша медицинская история под контролем</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="8" fill="#2563eb"/>
+                    <path d="M16 8V24M10 16H22" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                <span>MedHistory</span>
+            </div>
+            <nav class="nav">
+                <a href="#features">Возможности</a>
+                <a href="#how-it-works">Как работает</a>
+                <a href="#benefits">Преимущества</a>
+                <a href="#cta" class="btn-primary">Начать</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Вся ваша медицинская <span class="gradient-text">история в одном месте</span>
+                    </h1>
+                    <p class="hero-description">
+                        Автоматически каталогизируем и структурируем все медицинские документы.
+                        Сокращаем время сбора анамнеза с 15-20 минут до 2-3 минут.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#cta" class="btn-primary btn-large">Попробовать бесплатно</a>
+                        <a href="#how-it-works" class="btn-secondary btn-large">Как это работает</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">90%</div>
+                            <div class="stat-label">точность AI</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">&lt;30 сек</div>
+                            <div class="stat-label">анализ документа</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">конфиденциальность</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="mockup-container">
+                        <div class="mockup-screen">
+                            <div class="timeline-preview">
+                                <div class="timeline-item" style="animation-delay: 0.2s;">
+                                    <div class="timeline-icon timeline-icon-analysis"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-date">15 марта 2024</div>
+                                        <div class="timeline-title">Анализ крови</div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item" style="animation-delay: 0.4s;">
+                                    <div class="timeline-icon timeline-icon-doctor"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-date">10 марта 2024</div>
+                                        <div class="timeline-title">Прием терапевта</div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item" style="animation-delay: 0.6s;">
+                                    <div class="timeline-icon timeline-icon-scan"></div>
+                                    <div class="timeline-content">
+                                        <div class="timeline-date">5 марта 2024</div>
+                                        <div class="timeline-title">УЗИ органов</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Проблема</span>
+                <h2 class="section-title">Медицинские данные разбросаны и недоступны</h2>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">📁</div>
+                    <h3>Фрагментация данных</h3>
+                    <p>Документы хранятся в разных медицинских сервисах, часть в электронном виде, часть — рукописная</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">⏱️</div>
+                    <h3>Потеря времени</h3>
+                    <p>Сбор анамнеза занимает 15-20 минут на каждом приеме. Повторные вопросы и процедуры</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">❌</div>
+                    <h3>Потеря контекста</h3>
+                    <p>При смене врача теряется история лечения. Врач не видит полную картину</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">💸</div>
+                    <h3>Лишние расходы</h3>
+                    <p>Дублирование анализов и процедур из-за отсутствия доступа к предыдущим результатам</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution-section">
+        <div class="container">
+            <div class="solution-content">
+                <div class="solution-text">
+                    <span class="section-label">Решение</span>
+                    <h2 class="section-title">AI-помощник для управления медицинской историей</h2>
+                    <p class="section-description">
+                        MedHistory автоматически анализирует ваши медицинские документы,
+                        извлекает важную информацию и визуализирует всю историю на удобном timeline.
+                    </p>
+                    <ul class="solution-list">
+                        <li>
+                            <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" fill="#10b981"/>
+                                <path d="M8 12l2 2 4-4" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <div>
+                                <strong>Загружайте любые документы:</strong> PDF, фото, DOCX, даже рукописные заметки
+                            </div>
+                        </li>
+                        <li>
+                            <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" fill="#10b981"/>
+                                <path d="M8 12l2 2 4-4" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <div>
+                                <strong>AI автоматически анализирует:</strong> тип документа, специализация, дата, диагнозы
+                            </div>
+                        </li>
+                        <li>
+                            <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" fill="#10b981"/>
+                                <path d="M8 12l2 2 4-4" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <div>
+                                <strong>Визуализация на timeline:</strong> вся история на одном экране с фильтрами
+                            </div>
+                        </li>
+                        <li>
+                            <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" fill="#10b981"/>
+                                <path d="M8 12l2 2 4-4" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <div>
+                                <strong>Отчеты для врачей:</strong> генерируйте PDF-резюме за секунды
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="solution-visual">
+                    <div class="upload-demo">
+                        <div class="upload-icon">📄</div>
+                        <div class="upload-arrow">→</div>
+                        <div class="ai-icon">🤖</div>
+                        <div class="upload-arrow">→</div>
+                        <div class="result-icon">✅</div>
+                    </div>
+                    <div class="process-labels">
+                        <span>Загрузка</span>
+                        <span>AI-анализ</span>
+                        <span>Готово</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Возможности</span>
+                <h2 class="section-title">Всё для управления медицинской историей</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI-анализ документов</h3>
+                    <p>Автоматическое распознавание типа документа, специализации врача, даты и ключевых данных. Поддержка рукописного текста.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Интерактивный Timeline</h3>
+                    <p>Визуализация всей медицинской истории на временной шкале с фильтрами по специализациям и типам документов.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📋</div>
+                    <h3>Отчеты для врачей</h3>
+                    <p>Генерация PDF-отчетов с хронологией лечения и ключевыми результатами для передачи новому врачу.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Умная классификация</h3>
+                    <p>Автоматическая категоризация: приемы врачей, анализы, исследования, выписки, рецепты.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">☁️</div>
+                    <h3>Облачное хранение</h3>
+                    <p>Надежное хранение оригиналов документов с доступом из любого устройства в любое время.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Безопасность данных</h3>
+                    <p>Шифрование данных, защищенное соединение HTTPS, полное соответствие требованиям конфиденциальности.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Как это работает</span>
+                <h2 class="section-title">Четыре простых шага</h2>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Загрузите документы</h3>
+                        <p>Перетащите файлы или сделайте фото медицинских документов. Поддерживаются PDF, изображения, DOCX.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>AI анализирует содержимое</h3>
+                        <p>Искусственный интеллект автоматически распознает тип документа, дату, специализацию и ключевые данные.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Просматривайте историю</h3>
+                        <p>Интерактивный timeline показывает все события. Фильтруйте по специализациям, датам и типам документов.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Генерируйте отчеты</h3>
+                        <p>Создавайте PDF-отчеты для врачей одним кликом. Вся необходимая информация в структурированном виде.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Преимущества</span>
+                <h2 class="section-title">Почему MedHistory?</h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-header">
+                        <div class="benefit-icon-large">⚡</div>
+                        <h3>Экономия времени</h3>
+                    </div>
+                    <p>Сокращение времени сбора анамнеза с 15-20 минут до 2-3 минут на приеме</p>
+                    <div class="benefit-metric">
+                        <span class="metric-value">85%</span>
+                        <span class="metric-label">быстрее</span>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-header">
+                        <div class="benefit-icon-large">🎯</div>
+                        <h3>Точность диагностики</h3>
+                    </div>
+                    <p>Врач видит полную картину вашего здоровья, что повышает точность назначений</p>
+                    <div class="benefit-metric">
+                        <span class="metric-value">100%</span>
+                        <span class="metric-label">контекст</span>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-header">
+                        <div class="benefit-icon-large">💰</div>
+                        <h3>Снижение расходов</h3>
+                    </div>
+                    <p>Нет необходимости в повторных анализах и дублировании исследований</p>
+                    <div class="benefit-metric">
+                        <span class="metric-value">↓40%</span>
+                        <span class="metric-label">затрат</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Возьмите медицинскую историю под контроль</h2>
+                <p class="cta-description">
+                    Начните бесплатно — загрузите первые документы и оцените возможности AI-анализа
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn-primary btn-large">Начать бесплатно</button>
+                    <button class="btn-secondary btn-large">Смотреть демо</button>
+                </div>
+                <p class="cta-note">Бесплатный доступ до 50 документов. Кредитная карта не требуется.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="32" height="32" rx="8" fill="#2563eb"/>
+                            <path d="M16 8V24M10 16H22" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                        <span>MedHistory</span>
+                    </div>
+                    <p>Персональная система управления медицинской историей</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Продукт</h4>
+                        <a href="#features">Возможности</a>
+                        <a href="#how-it-works">Как работает</a>
+                        <a href="#benefits">Преимущества</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Поддержка</h4>
+                        <a href="#">Документация</a>
+                        <a href="#">FAQ</a>
+                        <a href="#">Контакты</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Компания</h4>
+                        <a href="#">О нас</a>
+                        <a href="#">Конфиденциальность</a>
+                        <a href="#">Условия использования</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MedHistory. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
